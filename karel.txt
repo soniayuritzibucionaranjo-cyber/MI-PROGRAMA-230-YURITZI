@@ -1,0 +1,14 @@
+iniciar-programa
+
+   define-nueva-instruccion gira(yuri) como
+    inicio
+      repetir yuri veces 
+      inicio
+      fin;
+    fin;
+    
+   inicia-ejecucion
+      gira(9000);
+       apagate;
+   termina-ejecucion
+finalizar-programa
